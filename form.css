@@ -1,0 +1,62 @@
+form{
+
+width: 700px;
+margin: auto;
+padding: 40px;
+border-radius: 20px;
+box-shadow: 0 0 40px red;
+color: white;
+background-color: blue;
+
+}
+legend{
+
+    font-size: 30px;
+    font-weight: bold;
+    text-align: centre;
+    text-shadow: 4px 4px 30px gray;
+}
+input[type="text"], input[type="email"], input[type="password"], input[type="date"], input[type="datetime-local"], input[type="tel"],select{
+
+width: 100%;
+border-radius: 15px;
+height: 25px;
+border: none;
+margin-top:15px;
+padding-left: 10px;
+padding-right: 10px;
+}
+button{
+background-color: green;
+border-radius: 20px;
+width: 150px;
+height: 50px;
+text-size-adjust: 20px;
+
+}
+button:hover{
+    background-color: brown;
+    color: white;
+}
+form{
+    background-image: url(Assets/Reg.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+textarea{
+    width: 700px;
+    
+}
+legend{
+    text-align: center;
+}
+button{
+    display: block;
+    margin: auto;
+}
+body{
+    background-image: url("./Assets/reg2.jpg");
+    background-size: cover;
+
+}
